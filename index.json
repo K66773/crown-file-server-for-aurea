@@ -1,4 +1,10 @@
 {
   "format": 1,
-  "packages": []
+  "packages": [
+    {"name": "browser", "id": "aurea.app.browser", "version": "1.1.0", "kind": "run", "file": "Browser.cli.run", "size": 615152, "sha256": "da2edebd126e7389278e45c87f9428cc1fac4cbdda50b6d94b974d2133b82b58", "url": "https://github.com/K66773/crown-file-server-for-aurea/releases/download/packages-1/Browser.cli.run", "summary": "Small web browser", "license": "AureaOS"},
+    {"name": "forge", "id": "aurea.app.forge", "version": "1.0.0", "kind": "run", "file": "AureaForge.cli.run", "size": 527616, "sha256": "3b552107432c30ebc0c0a9086af3c7290d54eb1c4443b0702c667608c82b6ca0", "url": "https://github.com/K66773/crown-file-server-for-aurea/releases/download/packages-1/AureaForge.cli.run", "summary": "Editor and project shell", "license": "AureaOS"},
+    {"name": "nettest", "id": "aurea.app.nettest", "version": "1.1.0", "kind": "run", "file": "NetTest.cli.run", "size": 384624, "sha256": "f009bfb3ec6af9a1d3dcf8ea5b97c6e07e83ef66078ecec4854b977346080604", "url": "https://github.com/K66773/crown-file-server-for-aurea/releases/download/packages-1/NetTest.cli.run", "summary": "Checks name resolution and web connections", "license": "AureaOS"},
+    {"name": "notepad", "id": "aurea.app.notepad", "version": "1.2.4", "kind": "run", "file": "Notepad.cli.run", "size": 150920, "sha256": "85be8b57b123aa6a5f5ba7f12a3909bfa83fb321952d2481a207de358763302f", "url": "https://github.com/K66773/crown-file-server-for-aurea/releases/download/packages-1/Notepad.cli.run", "summary": "Text editor", "license": "AureaOS"},
+    {"name": "snake-arena", "id": "aurea.app.snake_arena", "version": "3.0.0", "kind": "run", "file": "SnakeArena.cli.run", "size": 36061600, "sha256": "25b1dae08cb671a0b01106c2b02ba8b277d5af5a2e8d9cb15025cd685c537ae2", "url": "https://github.com/K66773/crown-file-server-for-aurea/releases/download/packages-1/SnakeArena.cli.run", "summary": "Snake game", "license": "AureaOS"}
+  ]
 }
