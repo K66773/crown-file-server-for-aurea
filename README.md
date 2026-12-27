@@ -18,7 +18,14 @@ optional.
 
 ## Status
 
-The index is empty. Crown itself is not part of an AureaOS release yet.
+The index is signed (RSA-3072, SHA-256) and lists six packages. `crown -L`
+shows them, `crown -I <name>` downloads, checks and installs one, `crown -R
+<name>` removes it. I have run that path in QEMU with AureaOS 0.2.11, not on
+real hardware yet.
+
+`aurea-web` is an early version of my own browser. It needs AureaOS 0.2.11 or
+newer; older systems refuse it. The licence texts of the third-party parts it
+contains are in `AureaWeb-LICENSES.txt` next to the package.
 
 Every package lists its licence in the index. Third-party components are
 only published when their licence allows redistribution.
