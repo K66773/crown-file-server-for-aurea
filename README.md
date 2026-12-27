@@ -26,11 +26,12 @@ update from `aurea-web` 0.1.1 to 0.1.2, in QEMU with AureaOS 0.2.13, not on
 real hardware yet. On 0.2.12 and older, `crown -I` can answer "failed (4)"
 while the system volume is busy; repeat the command, or update to 0.2.13.
 
-`aurea-web` is an early version of my own browser, currently 0.1.2. It needs
+`aurea-web` is an early version of my own browser, currently 0.1.3. It needs
 AureaOS 0.2.11 or newer; older systems refuse it. Arabic, Hebrew, Indic and
 Thai text is shaped correctly, right-to-left text reads in the right order,
 and emoji appear in colour. Some scripts need fonts that arrive with a later
-system update. The licence texts of the third-party parts it
+system update. Since 0.1.3, pages you visit again load from a local cache,
+and web workers and form checks work. The licence texts of the third-party parts it
 contains are in `AureaWeb-LICENSES.txt` next to the package.
 
 Every package lists its licence in the index. Third-party components are
