@@ -20,11 +20,17 @@ optional.
 
 The index is signed (RSA-3072, SHA-256) and lists six packages. `crown -L`
 shows them, `crown -I <name>` downloads, checks and installs one, `crown -R
-<name>` removes it. I have run that path in QEMU with AureaOS 0.2.11, not on
-real hardware yet.
+<name>` removes it, and `crown -I <name>` on an installed package updates it
+when the index lists a newer version. I have run that path, including the
+update from `aurea-web` 0.1.1 to 0.1.2, in QEMU with AureaOS 0.2.13, not on
+real hardware yet. On 0.2.12 and older, `crown -I` can answer "failed (4)"
+while the system volume is busy; repeat the command, or update to 0.2.13.
 
-`aurea-web` is an early version of my own browser. It needs AureaOS 0.2.11 or
-newer; older systems refuse it. The licence texts of the third-party parts it
+`aurea-web` is an early version of my own browser, currently 0.1.2. It needs
+AureaOS 0.2.11 or newer; older systems refuse it. Arabic, Hebrew, Indic and
+Thai text is shaped correctly, right-to-left text reads in the right order,
+and emoji appear in colour. Some scripts need fonts that arrive with a later
+system update. The licence texts of the third-party parts it
 contains are in `AureaWeb-LICENSES.txt` next to the package.
 
 Every package lists its licence in the index. Third-party components are
